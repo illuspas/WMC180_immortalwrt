@@ -1,10 +1,11 @@
 # ImmortalWrt Firmware for WMC180
+![](screenshot.png)
 
 ## 版本说明
 - 主线uboot
 - 按键，LED，WIFI，LAN全部可用
 - 全部软件可在线安装，kmod正常安装
-- 保留原系统前几个分区表，剩余空间全部可用 90M+ 空间可装软件
+- 保留原系统前几个分区表，剩余空间全部可用
   
 ## 刷机步骤
 - 先root你的设备
